@@ -1,0 +1,119 @@
+ACME CORPORATION — PROCUREMENT PROCESS MANUAL
+Version 2.1 | Effective: March 1, 2025 | Owner: Finance & Procurement Department
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. PURPOSE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+This document outlines the standard procedures for requesting, approving, and
+fulfilling all company purchases of goods and services. It ensures fiscal
+responsibility, compliance, and transparency in all procurement activities.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2. PROCUREMENT APPROVAL THRESHOLDS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  | Purchase Amount          | Approver(s) Required                          |
+  |--------------------------|-----------------------------------------------|
+  | Up to $500               | Direct Manager                                |
+  | $501 – $1,000            | Direct Manager + Cost Center Owner            |
+  | $1,001 – $5,000          | Department Head                               |
+  | $5,001 – $10,000         | Department Head + Finance Controller          |
+  | $10,001 – $50,000        | CFO (Chief Financial Officer)                 |
+  | $50,001 – $200,000       | CFO + CEO                                     |
+  | Above $200,000           | Board Approval Required                       |
+
+  Important: All thresholds refer to the total contract value, not individual
+  line items. Splitting a purchase to avoid approval thresholds is a policy
+  violation.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+3. STANDARD PROCUREMENT WORKFLOW
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+3.1 Step-by-Step Process
+
+  Step 1 — NEED IDENTIFICATION
+    Employee identifies a business need requiring a purchase.
+    Documents the business justification clearly.
+
+  Step 2 — PURCHASE REQUEST (PR)
+    Submit a Purchase Request form via the procurement portal (proc.acme.com).
+    Required fields: Description, Quantity, Estimated Cost, Business Justification,
+    Preferred Vendor (if any), Required Delivery Date.
+
+  Step 3 — BUDGET CHECK
+    System automatically checks if the purchase falls within the department's
+    approved budget. If over budget, a Budget Exception Request is raised to Finance.
+
+  Step 4 — MANAGER APPROVAL
+    Direct manager reviews and approves or rejects the PR within 3 business days.
+    For rejects, manager must provide written reason.
+
+  Step 5 — PROCUREMENT TEAM REVIEW
+    For purchases above $1,000, the Procurement team reviews vendor selection,
+    pricing, and terms. They may suggest alternatives.
+
+  Step 6 — VENDOR QUOTATION & SELECTION
+    - Below $1,000: Single quote acceptable
+    - $1,001 – $10,000: Minimum 2 competitive quotes required
+    - Above $10,000: Minimum 3 competitive quotes required; formal RFQ process
+    - Above $50,000: Formal RFP (Request for Proposal) process mandatory
+
+  Step 7 — PURCHASE ORDER (PO) ISSUANCE
+    Procurement team issues an official Purchase Order to the selected vendor.
+    No verbal commitments or commitments via personal email are valid.
+
+  Step 8 — GOODS RECEIPT / SERVICE CONFIRMATION
+    Requestor confirms receipt of goods or completion of services.
+    Three-way match: PO vs. Delivery Note vs. Vendor Invoice.
+
+  Step 9 — INVOICE PROCESSING & PAYMENT
+    Finance processes payment as per agreed terms.
+    Standard payment terms: Net 30 days from invoice date.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+4. VENDOR MANAGEMENT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+4.1 Approved Vendor List (AVL)
+  - Purchases above $5,000 must use vendors on the Approved Vendor List
+  - New vendor onboarding requires: Business registration, tax ID, bank details,
+    compliance certifications, and security assessment (for IT vendors)
+  - Vendors are reviewed annually for performance and compliance
+
+4.2 Vendor Conflicts of Interest
+  - Employees must disclose any personal relationship with a vendor
+  - Gifts from vendors above $50 in value must be reported to Procurement
+  - Employees cannot approve purchases from vendors in which they hold equity
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+5. EMERGENCY PROCUREMENT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  - Allowed only for business-critical situations where normal process would
+    cause significant operational disruption
+  - Maximum value: $5,000 without prior approval
+  - Requires retroactive PO submission within 24 hours
+  - Requires written explanation from Department Head
+  - More than 3 emergency procurements in a quarter triggers a process audit
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+6. TECHNOLOGY PURCHASES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  All hardware, software, SaaS subscriptions, and cloud services require
+  additional review by the IT Security team before PO issuance, regardless of
+  the purchase amount. This is to ensure data security and license compliance.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+7. POLICY VIOLATIONS & CONSEQUENCES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  - Unauthorized purchases (without PO) will not be reimbursed by the company
+  - Purchase splitting is subject to disciplinary action up to and including
+    termination
+  - Violations are reviewed by the Internal Audit team quarterly
+
+Contact: procurement@acme.com | Procurement Helpdesk: Ext. 2050
+CFO Office: cfo-office@acme.com | Finance Controller: Ext. 2100

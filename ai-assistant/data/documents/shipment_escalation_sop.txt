@@ -1,0 +1,123 @@
+ACME CORPORATION — SHIPMENT ESCALATION STANDARD OPERATING PROCEDURE (SOP)
+Document ID: OPS-SOP-007 | Version: 1.4 | Effective: February 15, 2025
+Owner: Operations & Logistics Department
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. OBJECTIVE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+This SOP defines the step-by-step escalation process for delayed, lost, or
+damaged shipments. It ensures swift resolution, clear accountability, and
+consistent customer communication throughout the resolution process.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2. DEFINITIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  - Delayed Shipment: Shipment that has not arrived within 24 hours past the
+    committed delivery date
+  - Lost Shipment: Shipment with no tracking update for 72+ hours that cannot
+    be located by the carrier
+  - Damaged Shipment: Goods received with physical damage confirmed by recipient
+  - Critical Shipment: Shipments marked as HIGH priority in the system or
+    shipments valued above $10,000
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+3. ESCALATION LEVELS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+LEVEL 1 — LOGISTICS COORDINATOR (0 to 24 hours after delay detected)
+  Trigger: Shipment is 24 hours past committed delivery date
+  Owner: Assigned Logistics Coordinator
+  Actions:
+    a) Check carrier tracking system for real-time status
+    b) Contact carrier's customer service line directly
+    c) Update internal shipment tracking system with findings
+    d) Notify the requesting team/customer via email with ETA update
+    e) Document all communications in the shipment record
+  Resolution Target: ETA confirmed within 4 business hours
+
+LEVEL 2 — LOGISTICS MANAGER (24 to 72 hours after delay detected)
+  Trigger: No resolution from Level 1 within 24 hours
+  Owner: Logistics Manager
+  Actions:
+    a) Escalate to carrier's dedicated account manager (not general helpline)
+    b) Assess whether alternative carrier or re-shipment is required
+    c) Notify the customer/requestor of escalation and updated timeline
+    d) Loop in the Procurement team if vendor-related issues are suspected
+    e) Initiate insurance claim process if loss is suspected
+    f) Daily status updates to all stakeholders
+  Resolution Target: Firm action plan within 8 business hours of escalation
+
+LEVEL 3 — DIRECTOR OF OPERATIONS (72 hours to 5 business days)
+  Trigger: No firm resolution after Level 2 for 48 hours
+  Owner: Director of Operations
+  Actions:
+    a) Direct engagement with carrier's regional or national director
+    b) Authorize emergency re-shipment if goods are critical to operations
+    c) Notify VP of Operations and affected Business Unit Head
+    d) Customer communication: Written letter/email from Director level
+    e) Review carrier performance for contract compliance
+    f) Engage Legal team if carrier is in breach of SLA
+  Resolution Target: Full resolution or re-shipment within 2 business days
+
+LEVEL 4 — VP OF OPERATIONS / EXECUTIVE ESCALATION (5+ business days)
+  Trigger: Shipment remains unresolved after 5 business days
+  Owner: VP of Operations
+  Actions:
+    a) Executive-level intervention with carrier's C-suite if necessary
+    b) Full incident report drafted and shared with CEO
+    c) Activate contingency supply chain plan if applicable
+    d) Engage insurance company for formal claim
+    e) Legal action assessment for breach of contract
+    f) Post-incident review scheduled within 10 days of resolution
+  Resolution Target: Formal resolution plan within 24 hours
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+4. CRITICAL SHIPMENT FAST-TRACK ESCALATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+For shipments marked CRITICAL or valued above $10,000:
+  - Skip Level 1; begin directly at Level 2
+  - If not resolved in 24 hours at Level 2, immediately move to Level 3
+  - CEO must be briefed if critical shipment remains unresolved beyond 72 hours
+  - All critical shipment escalations must be logged in the Priority Incidents
+    register on the Operations dashboard
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+5. DAMAGED SHIPMENT PROCESS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Step 1: Recipient photographs damage at time of delivery
+  Step 2: Note damage on the carrier's delivery receipt before signing
+  Step 3: Logistics Coordinator informed within 2 hours of delivery
+  Step 4: Formal claim filed with carrier within 24 hours
+  Step 5: Parallel claim filed with insurance within 48 hours
+  Step 6: Replacement order triggered if goods are critical
+  Severity determines escalation level (use table in Section 3 above)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+6. KEY CONTACTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  | Role                      | Name                  | Contact             |
+  |---------------------------|-----------------------|---------------------|
+  | Logistics Coordinator     | James Thornton        | Ext. 3010           |
+  | Logistics Manager         | Sarah Chen            | Ext. 3050           |
+  | Director of Operations    | Michael Osei          | Ext. 3100           |
+  | VP of Operations          | Diana Patel           | Ext. 3200           |
+  | Legal (Contracts)         | Raj Mehta             | Ext. 4010           |
+  | Insurance Coordinator     | Linda Hawkins         | Ext. 2080           |
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+7. DOCUMENTATION REQUIREMENTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+All escalations must be documented in the Shipment Incident Log system with:
+  - Shipment ID and PO reference
+  - Date/time escalation was triggered
+  - Level of escalation
+  - Actions taken with timestamps
+  - Communications log
+  - Resolution date and method
+Records are retained for 3 years per regulatory requirement.

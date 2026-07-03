@@ -1,0 +1,21 @@
+Branch,Region,Revenue,Orders,Avg_Order_Value,Customer_Satisfaction,Employees,Return_Rate_Pct
+New York,Northeast,145000,320,453.13,4.7,45,3.2
+Los Angeles,West,132000,290,455.17,4.5,42,4.1
+Chicago,Midwest,98000,210,466.67,4.6,31,2.8
+Houston,South,115000,255,450.98,4.3,38,5.2
+Phoenix,West,72000,165,436.36,4.2,24,6.1
+Philadelphia,Northeast,84000,185,454.05,4.8,28,2.5
+San Antonio,South,61000,140,435.71,4.1,20,7.3
+San Diego,West,89000,198,449.49,4.4,29,3.9
+Dallas,South,121000,268,451.49,4.6,40,3.4
+San Jose,West,107000,232,461.21,4.9,35,2.1
+Austin,South,95000,208,456.73,4.7,32,2.9
+Jacksonville,South,54000,122,442.62,4.0,18,8.1
+Fort Worth,South,67000,151,443.71,4.2,22,5.8
+Columbus,Midwest,58000,132,439.39,4.3,19,4.7
+Charlotte,Southeast,79000,175,451.43,4.5,26,3.6
+Indianapolis,Midwest,52000,118,440.68,4.1,17,6.4
+Seattle,West,118000,260,453.85,4.8,39,2.3
+Denver,West,86000,192,447.92,4.6,28,3.1
+Boston,Northeast,141000,312,451.92,4.9,44,2.0
+Nashville,Southeast,71000,160,443.75,4.4,23,4.3

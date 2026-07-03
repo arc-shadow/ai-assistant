@@ -1,0 +1,136 @@
+ACME CORPORATION — CUSTOMER SUPPORT GUIDE
+Version 4.0 | Effective: April 1, 2025 | Owner: Customer Experience Department
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. OVERVIEW
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+This guide defines the standards, processes, and escalation paths for the ACME
+Customer Support team. It applies to all support agents, team leads, and
+managers across phone, email, and chat channels.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2. SUPPORT TIERS & SERVICE LEVEL AGREEMENTS (SLAs)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+2.1 Customer Tiers
+
+  | Tier     | Customer Type           | Dedicated Support |
+  |----------|-------------------------|-------------------|
+  | Platinum | Enterprise ($1M+ ARR)   | Named CSM + Phone |
+  | Gold     | Mid-Market ($100K+ ARR) | Priority Queue    |
+  | Silver   | SMB ($10K+ ARR)         | Standard Queue    |
+  | Basic    | Self-Service            | Email/Chat Only   |
+
+2.2 Response Time SLAs
+
+  | Priority   | Definition                              | First Response | Resolution |
+  |------------|----------------------------------------|----------------|------------|
+  | P1-Critical| System down, no workaround available    | 15 minutes     | 4 hours    |
+  | P2-High    | Major feature broken, workaround exists | 2 hours        | 8 hours    |
+  | P3-Medium  | Partial impact, workaround available    | 8 hours        | 3 days     |
+  | P4-Low     | Minor issue, cosmetic, or question      | 24 hours       | 7 days     |
+
+  Note: SLAs are for business hours (9 AM – 6 PM, Monday – Friday) unless
+  the customer has a 24/7 SLA add-on.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+3. ISSUE CATEGORIES & ROUTING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+3.1 Category Definitions
+
+  BILLING & ACCOUNTS
+    - Incorrect charges, refund requests, invoice queries
+    - Routing: Billing Support Specialist → Finance Escalation if >$1,000
+    - Refunds up to $500 can be issued by Tier-1 agents with Manager confirmation
+
+  TECHNICAL ISSUES
+    - Product bugs, API errors, integration problems
+    - Routing: Technical Support → Engineering (Tier-3) for bugs
+    - All P1 issues go directly to on-call Engineering lead
+
+  PRODUCT USAGE / HOW-TO
+    - Feature questions, best practices, configuration help
+    - Routing: Tier-1 Knowledge Base → Tier-2 for advanced configuration
+    - Screen-sharing sessions allowed for Gold and above
+
+  ACCOUNT MANAGEMENT
+    - Upgrades, downgrades, cancellations, data exports
+    - Routing: Account Management team (not Support)
+    - Cancellations require a Retention Specialist call-back within 24 hours
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+4. ESCALATION PROCESS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+4.1 When to Escalate
+  - Issue cannot be resolved with available tools and knowledge
+  - Customer has expressed dissatisfaction twice in the same interaction
+  - SLA breach is imminent (within 1 hour of SLA deadline)
+  - Customer is a Platinum tier requesting manager involvement
+  - Issue involves potential legal or compliance implications
+
+4.2 Escalation Chain
+
+  Tier 1 — SUPPORT AGENT (initial contact)
+    - Handle routine queries, follow knowledge base
+    - Resolve P3/P4 issues independently
+    - For P1/P2: Immediately loop in Team Lead
+
+  Tier 2 — SUPPORT TEAM LEAD
+    - Handle escalated complex issues
+    - Directly manage P1/P2 tickets
+    - Authorize minor refunds and credits (up to $200)
+    - Escalate to Tier 3 if unresolved in 2 hours
+
+  Tier 3 — SENIOR SUPPORT SPECIALIST / TECHNICAL LEAD
+    - Engineering-liaison for product bugs
+    - Access to advanced diagnostic tools
+    - Can authorize credits up to $2,000
+    - Escalate to Manager if customer demands it
+
+  Management Escalation — SUPPORT MANAGER
+    - Handle Executive-level customer complaints
+    - Authority to make commercial exceptions
+    - Interface with Legal for compliance issues
+    - Any escalation involving media or regulatory bodies goes to VP Customer Success
+
+4.3 Escalation Transfer Protocol
+  Step 1: Brief the escalated contact BEFORE connecting to the customer
+  Step 2: Send a warm transfer email with full ticket context
+  Step 3: Do NOT make the customer repeat the issue
+  Step 4: Update ticket with reason for escalation
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+5. CUSTOMER COMMUNICATION STANDARDS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  - Always greet with the customer's name and confirm their account
+  - Acknowledge the issue fully before offering solutions
+  - Never promise a resolution timeline you cannot commit to
+  - For unresolved issues: provide a progress update every 4 hours (P1/P2)
+    or every 24 hours (P3/P4)
+  - Closing a ticket requires explicit customer confirmation of resolution
+  - CSAT survey sent automatically within 1 hour of ticket closure
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+6. KNOWLEDGE BASE USAGE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  - All agents must search the Knowledge Base BEFORE raising an internal question
+  - If a solution is found not in KB: Document it in KB within 24 hours of resolution
+  - KB articles older than 6 months must be reviewed for accuracy
+  - Agents are evaluated monthly on KB contribution rate (target: 2 articles/month)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+7. PROHIBITED ACTIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  - Sharing internal system credentials with customers
+  - Closing a ticket without customer confirmation of resolution
+  - Discounting without manager pre-approval
+  - Accessing customer data beyond what is needed for the current issue
+
+Support Team Email: support@acme.com | Internal: support-ops@acme.com
+On-Call Engineering: oncall-eng@acme.com | VP Customer Success: vp-cx@acme.com

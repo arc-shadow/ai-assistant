@@ -1,0 +1,114 @@
+ACME CORPORATION — EMPLOYEE LEAVE POLICY
+Version 3.2 | Effective: January 1, 2025 | Approved by: Chief People Officer
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. PURPOSE AND SCOPE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+This policy establishes guidelines for all categories of employee leave at ACME
+Corporation. It applies to all full-time, part-time, and contractual employees
+across all office locations worldwide.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2. TYPES OF LEAVE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+2.1 Annual / Privilege Leave (PL)
+  - Entitlement: 18 days per calendar year
+  - Accrual: 1.5 days per month, credited at the start of each month
+  - Maximum carryforward: 10 days (unused leave beyond 10 days lapses)
+  - Encashment: Up to 5 days per year can be encashed during the December cycle
+  - Eligibility: Available after completing 3 months of continuous service
+
+2.2 Sick Leave (SL)
+  - Entitlement: 12 days per calendar year (non-cumulative, no carryforward)
+  - Requires: Medical certificate for absences exceeding 3 consecutive days
+  - Usage: Cannot be taken in half-day increments unless approved by HR
+  - Documentation: Submit medical certificate within 48 hours of return
+
+2.3 Casual Leave (CL)
+  - Entitlement: 8 days per calendar year
+  - Usage: For short, unplanned absences; maximum 3 consecutive days
+  - Advance notice: At least 1 business day advance notice preferred
+  - Not combinable with other leave types without HR approval
+
+2.4 Maternity Leave
+  - Duration: 26 weeks (182 days) for the first two live births
+  - Subsequent births: 12 weeks
+  - Pre-delivery: Up to 8 weeks can be availed before expected delivery date
+  - Adoption/Surrogacy: 12 weeks for mothers adopting a child below 3 months
+
+2.5 Paternity Leave
+  - Duration: 10 working days, to be taken within 3 months of birth/adoption
+  - Eligibility: Male employees with less than 2 surviving children
+
+2.6 Emergency / Bereavement Leave
+  - Duration: Up to 5 days for immediate family (spouse, children, parents, siblings)
+  - Extended family: Up to 2 days with manager approval
+  - Definition of immediate family is as listed; in-laws are considered immediate family
+
+2.7 Compensatory Off (Comp-Off)
+  - Earned when employee works on declared company holidays or weekends
+  - Must be utilized within 60 days of earning; not encashable
+  - Requires prior manager approval for the compensatory work
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+3. LEAVE APPROVAL PROCESS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+3.1 Standard Approval Chain
+
+  Step 1 — Employee submits leave request via HR Portal (hr.acme.com)
+  Step 2 — Direct Manager reviews and approves/rejects within 2 business days
+  Step 3 — HR acknowledges and updates leave balance automatically
+  Step 4 — Employee receives email confirmation
+
+3.2 Approval Authority by Duration
+
+  | Leave Duration      | Approver                              |
+  |---------------------|---------------------------------------|
+  | 1 to 3 days         | Direct Manager                        |
+  | 4 to 5 days         | Direct Manager + HR notification      |
+  | 6 to 10 days        | Direct Manager + Department Head      |
+  | More than 10 days   | Department Head + HR Director         |
+  | More than 30 days   | VP / Business Unit Head + CHRO        |
+
+3.3 Emergency Leave
+  - In urgent situations, the employee must notify their direct manager by phone
+    or messaging app within 2 hours of the absence starting
+  - Formal leave application must be submitted within 24 hours of return
+
+3.4 Half-Day Leave
+  - Half-day leave can be applied for Casual Leave or Annual Leave only
+  - Morning half: 9:00 AM – 1:00 PM | Afternoon half: 2:00 PM – 6:00 PM
+  - Approval required from direct manager regardless of duration
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+4. LEAVE WITHOUT PAY (LWP)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  - Applicable when all paid leave balances are exhausted
+  - Duration: Maximum 90 days in a calendar year
+  - Approval: Requires VP and HR Director approval for any LWP exceeding 15 days
+  - Impact: LWP days affect annual increment eligibility if total exceeds 30 days/year
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+5. SPECIAL PROVISIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  - Sabbatical Leave: Senior employees (8+ years tenure) may apply for a 3-month
+    sabbatical; approved by BU Head and CHRO; maximum one sabbatical per employee
+  - Study Leave: Up to 12 months for company-sponsored education programs;
+    requires bond agreement for 2 years post-completion
+  - Public Holiday Sandwiching: If a public holiday falls between leave days,
+    it is NOT counted as a leave day
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+6. POLICY VIOLATIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  - Unauthorized absences (absence without approved leave) will be treated as
+    Leave Without Pay and may result in disciplinary action
+  - Misrepresentation of leave reasons is a serious misconduct
+
+For queries, contact: hr-support@acme.com | HR Helpdesk: Ext. 1001
