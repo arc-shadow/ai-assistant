@@ -17,14 +17,10 @@ cd ai-assistant
 # 2. Install dependencies
 pip install -r requirements.txt
 
-# 3. Get your FREE Groq API key
-#    → https://console.groq.com  (sign up → API Keys → Create)
-
-# 4. Create your .env file
+# 3. Create your .env file
 cp .env.example .env
-# Open .env and replace YOUR_GROQ_KEY_HERE with your key
 
-# 5. Run the app
+# 4. Run the app
 streamlit run app.py
 ```
 
@@ -74,7 +70,7 @@ ai-assistant/
 │       └── store.py              # SQLite feedback log
 │
 └── db/                           # Created at runtime
-    ├── vectors.db                # SQLite vector store
+    ├── vectors.db                # SQLite vector store # will be created on first question
     └── feedback.db               # Feedback log
 ```
 
